@@ -1,6 +1,6 @@
 # Day 12 Lab - Mission Answers
 
-> Student Name: Nguyễn Việt HoàngHoàng
+> Student Name: Nguyễn Việt Hoàng
 > Student ID: 2A202600455
 > Date: 2026-04-17
 

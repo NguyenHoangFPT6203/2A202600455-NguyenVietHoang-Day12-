@@ -26,7 +26,7 @@ curl https://agent-api-production-0ef2.up.railway.app/ready
 
 ```bash
 curl -X POST https://agent-api-production-0ef2.up.railway.app/ask \
-  -H "X-API-Key: my-secret-key" \
+  -H "X-API-Key: YOUR_KEY" \
   -H "Content-Type: application/json" \
   -d '{"user_id":"test","question":"Hello"}'
 # Actual: 200 OK
@@ -46,7 +46,7 @@ curl -X POST https://agent-api-production-0ef2.up.railway.app/ask \
 ```bash
 for i in {1..15}; do
   curl -s -o NUL -w "%{http_code}\n" -X POST https://agent-api-production-0ef2.up.railway.app/ask \
-    -H "X-API-Key: my-secret-key" \
+    -H "X-API-Key: YOUR_KEY" \
     -H "Content-Type: application/json" \
     -d "{\"user_id\":\"test\",\"question\":\"test $i\"}"
 done
@@ -61,7 +61,7 @@ done
 - MONTHLY_BUDGET_USD
 
 ## Screenshots
-- `screenshots/dashboard.png`
-- `screenshots/running.png`
-- `screenshots/test.png`
+- [Health check](screenshots/Health.png)
+- [Readiness check](screenshots/Readiness.png)
+- [API endpoint test](screenshots/API_endpoint.png)
 
